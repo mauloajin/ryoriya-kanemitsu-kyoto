@@ -1,0 +1,43 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "料理屋かねみつ｜四条烏丸の和食日本料理",
+    "weeklyHours": {
+      "日曜日の営業時間": "18:00-22:00",
+      "月曜日の営業時間": "18:00-22:00",
+      "火曜日の営業時間": "18:00-22:00",
+      "水曜日の営業時間": "",
+      "木曜日の営業時間": "18:00-22:00",
+      "金曜日の営業時間": "18:00-22:00",
+      "土曜日の営業時間": "18:00-22:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=5066769114687849462"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=5066769114687849462",
+    "https://www.ryoriya-kanemitsu.com/",
+    "https://www.tablecheck.com/ja/ryoriya-kanemitsu"
+  ],
+  "photoSource": {
+    "folder": "1zHS02ccBboTfsI5SSRC_3ZdaEbxF766_",
+    "hero": {
+      "driveId": "1NAyTNhpvqxgFYbZm455bbm5EqZf3fjNd",
+      "title": "FB05D83F-28ED-4AE6-982A-5A0A2BE3E345.jpeg",
+      "width": 1400,
+      "height": 934
+    },
+    "detail": {
+      "driveId": "1rl9aHxOcCZeJIKB0IDpZHwo4VYO3ZVPw",
+      "title": "F7120C0C-2F6E-42CD-AF01-06AE3F059D99.jpeg",
+      "width": 1400,
+      "height": 934
+    }
+  },
+  "omissions": [
+    "公式に昼のページはあるが現在基本情報は夜18〜22のみ。昼時間は掲載保留。",
+    "通常時間はGoogle CSVを優先して日英を統一。GoogleMaps公開名/NAP最終直接確認は親担当。"
+  ]
+}
